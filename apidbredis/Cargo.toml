@@ -1,0 +1,10 @@
+[package]
+name = "apidbredis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4"
+scylla = "0.9"
+redis = { version = "0.23", features = ["tokio-comp"] }
+tokio = { version = "1", features = ["full"] }
